@@ -6,12 +6,6 @@
 
 它专注做一件事：把普通、松散、偏职责型的简历，审计并重写成更有说服力的求职材料，方便你单独开源、维护和分发。
 
-## Star 趋势
-
-[![Resume Optimizer Star 增长趋势](./assets/star-growth.png)](https://github.com/wyh0626/resume-optimizer/stargazers)
-
-> 趋势图数据截至 2026-08-11 14:05（Asia/Shanghai）；页首徽章显示实时 Star 数量。
-
 ## 这个项目解决什么问题
 
 - 帮你找出简历里最致命的问题，而不是泛泛而谈
@@ -104,3 +98,9 @@ Use $resume-optimizer to audit my resume for a senior backend role.
 - 把两页以上的旧简历压缩成一页版
 - 面试前自查简历漏洞
 - 外包经历、转岗经历、空窗期的叙事修复
+
+## Star 趋势
+
+[![Resume Optimizer Star 增长趋势](./assets/star-growth.png)](https://github.com/wyh0626/resume-optimizer/stargazers)
+
+> 趋势图数据截至 2026-08-11 14:05（Asia/Shanghai）；页首徽章显示实时 Star 数量。
