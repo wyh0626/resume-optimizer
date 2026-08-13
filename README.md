@@ -6,14 +6,6 @@
 
 它专注做一件事：把普通、松散、偏职责型的简历，审计并重写成更有说服力的求职材料，方便你单独开源、维护和分发。
 
-<p align="center">
-  <img src="./assets/resume-white.png" width="620" alt="简历效果示例">
-</p>
-
-<p align="center">
-  <sub>内容由 resume-optimizer 优化，排版由 <a href="https://github.com/tw93/Kami">Kami</a> 完成 · 图中为虚构示例数据</sub>
-</p>
-
 ## 这个项目解决什么问题
 
 - 帮你找出简历里最致命的问题，而不是泛泛而谈
@@ -124,7 +116,7 @@ Use $resume-optimizer to audit my resume for a senior backend role.
 
 ### 效果预览
 
-Kami 默认是暖色纸感底（parchment），也可以改成纯白。两版内容完全相同：
+下面是一份用 Kami 排版的简历（内容为虚构示例数据）。Kami 默认是暖色纸感底（parchment），也可以改成纯白，两版内容完全相同：
 
 | Kami 原色（parchment） | 纯白背景 |
 | --- | --- |
