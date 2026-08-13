@@ -1,6 +1,7 @@
 # Resume Optimizer
 
 [![GitHub Stars](https://img.shields.io/github/stars/wyh0626/resume-optimizer?style=flat-square&logo=github&label=Stars)](https://github.com/wyh0626/resume-optimizer/stargazers)
+[![skills.sh](https://skills.sh/b/wyh0626/resume-optimizer)](https://skills.sh/wyh0626/resume-optimizer)
 
 一个面向求职者的简历优化 Skill。
 
@@ -38,27 +39,40 @@ resume-optimizer/
 
 ## 安装
 
-### Codex
+### 一键安装（推荐）
+
+```bash
+npx skills add wyh0626/resume-optimizer
+```
+
+会自动装到当前 agent 的 skills 目录。支持 Claude Code、Codex、Cursor、GitHub Copilot、Windsurf、Gemini、Cline、OpenCode、Zed 等 20+ 客户端，由 [skills.sh](https://www.skills.sh/wyh0626/resume-optimizer) 提供。
+
+### 手动安装
+
+<details>
+<summary>用 git clone 装到指定目录</summary>
+
+Codex：
 
 ```bash
 mkdir -p ~/.codex/skills
 git clone https://github.com/wyh0626/resume-optimizer.git ~/.codex/skills/resume-optimizer
 ```
 
-### Claude Code
+Claude Code：
 
 ```bash
 mkdir -p ~/.claude/skills
 git clone https://github.com/wyh0626/resume-optimizer.git ~/.claude/skills/resume-optimizer
 ```
 
-### 手动安装
-
-把整个目录复制到你的 skills 目录中，至少保留：
+或直接把整个目录复制到你的 skills 目录，至少保留：
 
 - `SKILL.md`
 - `references/`
 - `agents/openai.yaml`
+
+</details>
 
 ## 使用方式
 
